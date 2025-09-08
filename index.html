@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kundal Sood - Free Websites</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      min-height: 100vh;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      background: linear-gradient(135deg, #dce775, #c0ca33);
+      color: #222;
+    }
+
+    /* Sticky Top Banner */
+    .banner {
+      position: fixed;
+      top: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      font-size: 2rem;
+      font-weight: 700;
+      text-align: center;
+      color: #2e2e2e;
+      padding: 12px 20px;
+      border-bottom: 3px solid #8d8d00;
+      text-shadow: 0 2px 4px rgba(0,0,0,0.15);
+      background: rgba(255, 255, 255, 0.4);
+      backdrop-filter: blur(6px);
+      z-index: 1000;
+    }
+
+    .section {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+      box-sizing: border-box;
+      animation: fadeIn 1.2s ease forwards;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Left: Photo */
+    .photo img {
+      width: 70%;   /* larger photo */
+      height: auto;
+      border-radius: 12px;
+      border: 4px solid #8d8d00;
+      object-fit: cover;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.25);
+      transition: transform 0.4s;
+    }
+    .photo img:hover {
+      transform: scale(1.05);
+    }
+
+    /* Right: Bio */
+    .bio {
+      text-align: center;
+      font-size: 1.2rem;
+      line-height: 1.7;
+      color: #1a1a1a;
+      max-width: 80%;
+      animation-delay: 0.4s;
+    }
+
+    .bio strong {
+      color: #000;
+    }
+
+    .tagline {
+      font-size: 1rem;
+      color: #555;
+      margin-top: -10px;
+      margin-bottom: 15px;
+    }
+
+    .bio a {
+      color: #333;
+      font-weight: bold;
+      text-decoration: none;
+      border-bottom: 1px solid #666;
+      transition: color 0.3s, border-color 0.3s;
+    }
+
+    .bio a:hover {
+      color: #6d6d00;
+      border-color: #6d6d00;
+    }
+
+    /* Contact button */
+    .contact-btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 26px;
+      font-size: 1rem;
+      font-weight: 600;
+      color: #fff;
+      background: linear-gradient(135deg, #8d8d00, #6d6d00);
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      text-decoration: none;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+      transition: background 0.3s, transform 0.2s;
+    }
+    .contact-btn:hover {
+      background: linear-gradient(135deg, #a5a500, #7a7a00);
+      transform: scale(1.05);
+    }
+
+    .contact-btn::before {
+      content: "✉️ ";
+    }
+
+    /* Footer */
+    footer {
+      position: fixed;
+      bottom: 10px;
+      width: 100%;
+      text-align: center;
+      font-size: 0.9rem;
+      color: #333;
+    }
+
+    /* Responsive for mobile */
+    @media (max-width: 768px) {
+      body {
+        grid-template-columns: 1fr;
+        grid-auto-rows: auto;
+        padding-top: 70px; /* space for banner */
+      }
+      .banner {
+        font-size: 1.3rem;
+        width: 100%;
+        left: 0;
+        transform: none;
+      }
+      .photo img {
+        width: 70%; /* scale properly on mobile too */
+      }
+      .bio {
+        max-width: 90%;
+        font-size: 1.1rem;
+        margin-top: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Sticky Top Banner -->
+  <div class="banner">
+    FREE WEBSITE (LIMITED OFFER)
+  </div>
+
+  <!-- Left: Your Photo -->
+  <div class="section photo">
+    <img src="profile.jpg" alt="Kundal Sood">
+  </div>
+
+  <!-- Right: Your Bio -->
+  <div class="section bio">
+    <p>
+      Hey! Nice to meet you, I am <strong>Kundal Sood</strong>.
+    </p>
+    <p class="tagline">
+      Frontend Learner | Free Website Creator
+    </p>
+    <p>
+      I am a coder (still learning). I create websites <strong>for free</strong>.  
+      To get in touch, email me at  
+      <a href="mailto:kundalsood@gmail.com">kundalsood@gmail.com</a>
+    </p>
+
+    <!-- Contact Button -->
+    <a href="mailto:kundalsood@gmail.com" class="contact-btn">Contact Me</a>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    © 2025 Kundal Sood. Made with ❤️ while learning.
+  </footer>
+</body>
+</html>
